@@ -49,8 +49,5 @@ Behavioural churn prediction for B2C / B2B customers: merged 4 telecom data sour
 NVIDIA: Building Transformer-Based NLP Applications · Fundamentals of Deep Learning · Applications of AI for Anomaly Detection
 AWS Academy Graduate: Cloud Foundations · Cisco CCNA: Introduction to Networks · Hedera Certified Developer Associate (HCDA) & Certified Foundation (HCF)
 
----
 
-## 📫 Contact
 
-Tunis, Tunisia · French, English (fluent), Arabic (native), German (basics)
