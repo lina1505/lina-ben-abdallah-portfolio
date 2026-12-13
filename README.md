@@ -33,9 +33,13 @@ Behavioural churn prediction for B2C / B2B customers: merged 4 telecom data sour
 ## 🛠️ Skills
 
 **GenAI & agents:** LLMs (Mistral, LLaMA, GPT-OSS), prompt engineering, LangGraph, n8n, multi-agent systems, conditional routing, fallbacks, tool orchestration
+
 **RAG & vector search:** embeddings, FAISS, Qdrant, pgvector, reranking (MedCPT)
+
 **ML / DL:** PyTorch, scikit-learn, Transformers, computer vision, NLP, calibration, evaluation design
+
 **Backend & cloud:** Python, FastAPI, Supabase / PostgreSQL, Docker, AWS
+
 **Data:** Pandas, NumPy, MySQL, Oracle, MongoDB, Neo4j, Hive, Apache Spark
 
 ---
