@@ -1,7 +1,6 @@
 # Lina Ben Abdallah — AI & Data Science Portfolio
 
 **Final-year Data Science engineering student at ESPRIT** · Agentic AI, LLMs & RAG
-Top of class for four consecutive years (annual averages 16.96–17.63 / 20)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-linabenabdallah-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/linabenabdallah)
 [![Email](https://img.shields.io/badge/Email-linabenabdallah5%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:linabenabdallah5@gmail.com)
